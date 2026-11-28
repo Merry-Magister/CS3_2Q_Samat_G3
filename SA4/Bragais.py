@@ -3,18 +3,32 @@
 # this is a placeholder indiv class, 
 # will update when someone makes a new file for this class
 class Individual:
-  def __init__(self, prop1, prop2, prop3):
+  def __init__(self, prop1="a", prop2="b", prop3="c"):
     self.prop1 = prop1; self.prop2 = prop2; self.prop3 = prop3
 
-  def __str__():
+  def __str__(self):
     return f"{self.prop1}, {self.prop2}"
   
 class Container:
-  def __init__():
-      
+  def __init__(self, name, ind1, ind2, ind3):
+    self.name = name
+    self.ind1 = ind1
+    self.ind2 = ind2
+    self.ind3 = ind3
+    
   def add(self):
-      self.ind = Individual(input("prop1 = "), input("prop2 = "), input("prop3 = "))
-      print(f"Added {self.ind}.")
+    if self.ind1 == None:
+      self.ind1 = Individual()
+      print(f"Added a class with {self.ind1}.")
+    elif self.ind2 == None:
+      self.ind2 = Individual()
+      print(f"Added a class with {self.ind2}.")
+    elif self.ind3 == None:
+      self.ind3 = Individual()
+      print(f"Added a class with {self.ind3}.")
+    else:
+      print("There are no more slots for classes.")
 
-contain = Container()
+
+contain = Container("container", None, None, None)
 contain.add()
