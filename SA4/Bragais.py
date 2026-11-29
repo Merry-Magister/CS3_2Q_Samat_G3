@@ -32,8 +32,6 @@ class Container:
 
   def removeBy(self, propertyValue):
 
-  def count(self):
-  
   """
 
 
