@@ -20,6 +20,9 @@ class Container:
     self.indivs.append(Individual())
     print(f"Added to the container.")
     print(f"The current collection is: {self.indivs}.")
+
+  def count(self):
+    print(f"There are {len(self.indivs)} items.")
     
   # setting up the next methods to work on tomorrow
   """
