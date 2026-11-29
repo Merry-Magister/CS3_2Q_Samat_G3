@@ -7,29 +7,20 @@ class Individual:
     self.prop1 = prop1; self.prop2 = prop2; self.prop3 = prop3
 
   def __str__(self):
-    return f"{self.prop1}, {self.prop2}"
+    return f"{self.prop1}, {self.prop2}"  # works in printing the object within a list
+  def __repr__(self): 
+    return f"{self.prop3}"
   
 class Container:
-  def __init__(self, name, ind1, ind2, ind3, propertyValue):
+  def __init__(self, name):
     self.name = name
-    self.ind1 = ind1
-    self.ind2 = ind2
-    self.ind3 = ind3
-    self.propertyValue = propertyValue
+    self.indivs = ["a"] 
     
   def add(self):
-    if self.ind1 == None:
-      self.ind1 = Individual()
-      print(f"Added a {self.ind1.prop3} with {self.ind1}.")
-    elif self.ind2 == None:
-      self.ind2 = Individual()
-      print(f"Added a {self.ind2.prop3} with {self.ind2}.")
-    elif self.ind3 == None:
-      self.ind3 = Individual()
-      print(f"Added a {self.ind3.prop3} with {self.ind3}.")
-    else:
-      print("There are no more slots for classes.")
-
+    self.indivs.append(Individual())
+    print(f"Added to the container.")
+    print(f"The current collection is: {self.indivs}.")
+    
   # setting up the next methods to work on tomorrow
   """
   def getBy(self, propertyValue):
@@ -43,4 +34,4 @@ class Container:
   """
 
 
-contain = Container("container", None, None, None)
+contain = Container("container")
