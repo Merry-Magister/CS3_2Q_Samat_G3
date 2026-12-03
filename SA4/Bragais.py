@@ -28,16 +28,16 @@ class Container:
   def getAll(self):
     print(f"The current collection is: {self.indivs}.")
 
-  def getBy(self, propertyValue): # runs without error, but doesn't detect value yet.
+  def getBy(self, propertyValue):
     self.detector = False
     for item in self.indivs:
-        if getattr(item, item.prop1, False) == propertyValue:
+        if item.prop1 == propertyValue:
             print(f"Found: {item}.")
             self.detector = True
-        elif getattr(item, item.prop2, False) == propertyValue:
+        elif item.prop2 == propertyValue:
             print(f"Found: {item}.")
             self.detector = True
-        elif getattr(item, item.prop3, False) == propertyValue:
+        elif item.prop3 == propertyValue:
             print(f"Found: {item}.")
             self.detector = True
         else:
