@@ -7,14 +7,14 @@ class Individual:
     self.prop1 = prop1; self.prop2 = prop2; self.prop3 = prop3
 
   def __str__(self):
-    return f"{self.prop1}, {self.prop2}"  # works in printing the object within a list
-  def __repr__(self): 
+    return f"{self.prop1}, {self.prop2}" 
+  def __repr__(self): # works in printing the object within a list
     return f"{self.prop3}"
   
 class Container:
   def __init__(self, name):
     self.name = name
-    self.indivs = ["a"] 
+    self.indivs = [] 
     
   def add(self):
     self.indivs.append(Individual())
@@ -24,11 +24,12 @@ class Container:
   def count(self):
     print(f"There are {len(self.indivs)} items.")
     
+  def getAll(self):
+    print(f"The current collection is: {self.indivs}.")
+    
   # setting up the next methods to work on tomorrow
   """
   def getBy(self, propertyValue):
-
-  def getAll(self):
 
   def removeBy(self, propertyValue):
 
