@@ -14,7 +14,8 @@ class Individual:
 class Container:
   def __init__(self, name):
     self.name = name
-    self.indivs = [] 
+    self.indivs = []
+    self.detector = False
     
   def add(self):
     self.indivs.append(Individual())
@@ -26,12 +27,28 @@ class Container:
     
   def getAll(self):
     print(f"The current collection is: {self.indivs}.")
+
+  def getBy(self, propertyValue): # runs without error, but doesn't detect value yet.
+    self.detector = False
+    for item in self.indivs:
+        if getattr(item, item.prop1, False) == propertyValue:
+            print(f"Found: {item}.")
+            self.detector = True
+        elif getattr(item, item.prop2, False) == propertyValue:
+            print(f"Found: {item}.")
+            self.detector = True
+        elif getattr(item, item.prop3, False) == propertyValue:
+            print(f"Found: {item}.")
+            self.detector = True
+        else:
+            print("Searching...")
+    if self.detector != True:
+        print("There is nothing in the collection that has this property.")
+        
     
   # setting up the next methods to work on tomorrow
   """
-  def getBy(self, propertyValue):
-
-  def removeBy(self, propertyValue):
+    def removeBy(self, propertyValue): 
 
   """
 
