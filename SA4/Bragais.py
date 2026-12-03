@@ -1,5 +1,7 @@
 # coded by: Cai-Li Avrencel V. Bragais
 
+import random
+
 # this is a placeholder indiv class, 
 # will update when someone makes a new file for this class
 class Individual:
@@ -65,5 +67,9 @@ class Container:
     if self.detector != True:
         print("There is nothing in the collection that has this property.")
 
+  def shuffle(self):
+    print("Shuffling playlist...")
+    random.shuffle(self.indivs)
+    print(f"The order of the playlist is now: {self.indivs}")
 
 contain = Container("container")
