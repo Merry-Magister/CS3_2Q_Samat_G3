@@ -44,13 +44,26 @@ class Container:
             print("Searching...")
     if self.detector != True:
         print("There is nothing in the collection that has this property.")
-        
-    
-  # setting up the next methods to work on tomorrow
-  """
-    def removeBy(self, propertyValue): 
 
-  """
+  def removeBy(self, propertyValue):
+    self.detector = False
+    for item in self.indivs:
+        if item.prop1 == propertyValue:
+            self.indivs.remove(item)
+            print(f"Removed {item}.")
+            self.detector = True
+        elif item.prop2 == propertyValue:
+            self.indivs.remove(item)
+            print(f"Removed {item}.")
+            self.detector = True
+        elif item.prop3 == propertyValue:
+            self.indivs.remove(item)
+            print(f"Removed {item}.")
+            self.detector = True
+        else:
+            print("Searching...")
+    if self.detector != True:
+        print("There is nothing in the collection that has this property.")
 
 
 contain = Container("container")
