@@ -7,24 +7,24 @@ def main():
   playlist_name = input("Enter your playlist name: ")
   user_playlist = Playlist(playlist_name)
 
-  print("---------------")
-  print(f"{playlist_name}")
-  print("---------------")
+  print("------------------------------")
+  print(f"Playlist: {playlist_name}")
+  print("------------------------------")
 
   while True:
     print("\n What do you want to do?")
-    print("  • Add - Add to your playlist.") #add
-    print("  • Search - Search for songs, artists, etc.") #getBy
-    print("  • View all - Displays all songs in the playlist.") #getAll
-    print("  • Count - Shows your song count.") #count
-    print("  • Remove - Remove songs.") #removeBy
-    print("  • Shuffle - Shuffle playlist.") #shuffle
-    print("  • Exit - Exit program.") #exit
+    print("  • Add - Add to your playlist.")
+    print("  • Search - Search for songs, artists, etc.")
+    print("  • View all - Displays all songs in the playlist.")
+    print("  • Count - Shows your song count.")
+    print("  • Remove - Remove songs.")
+    print("  • Shuffle - Shuffle playlist.")
+    print("  • Exit - Exit program.")
 
     action = input("\nEnter action: ").lower()
 
     if action == "add":
-      print("\nAdd Song:")
+      print("\nAdding Song...")
       user_playlist.add()
 
     elif action == "search":
@@ -48,7 +48,7 @@ def main():
       user_playlist.removeBy(category, song)
 
     elif action == "shuffle":
-      print("\nShuffling Playlist:")
+      print("\nShuffling Playlist...")
 
     elif action == "exit":
       print(f"Exiting {playlist_name}")
