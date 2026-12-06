@@ -25,14 +25,7 @@ def main():
 
     if action == "add":
       print("\nAdding Song...")
-      title = input("Enter song title: ")
-      artist = input("Enter the artist: ")
-      album = input("Enter the album: ")
-      genre = input("Enter the genre: ")
-      release = input("Enter the date of release: ")
-      add_song = Song(title, artist, album, genre, release)
-      user_playlist.add(add_song)
-      print(f"Added {title}")
+      user_playlist.add()
 
     elif action == "search":
       print(f"\nSearching {playlist_name}...")
