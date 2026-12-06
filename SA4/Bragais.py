@@ -11,7 +11,7 @@ class Individual:
   def __str__(self):
     return f"{self.prop1}, {self.prop2}" 
   def __repr__(self): # works in printing the object within a list
-    return f"{self.prop3}"
+    return self.__str__()
   
 class Container:
   def __init__(self, name):
