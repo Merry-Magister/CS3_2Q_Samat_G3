@@ -1,18 +1,7 @@
 # coded by: Cai-Li Avrencel V. Bragais
 
 import random
-
-# this is a placeholder indiv class, 
-# will update when someone makes a new file for this class
-class Individual:
-  def __init__(self, prop1="a", prop2="b", prop3="c"):
-    self.prop1 = prop1; self.prop2 = prop2; self.prop3 = prop3
-
-  def __str__(self):
-    return f"{self.prop1}, {self.prop2}" 
-    
-  def __repr__(self): # works in printing the object within a list
-    return self.__str__()
+from Panganiban import Song
   
 class Playlist:
   def __init__(self, name):
@@ -21,7 +10,7 @@ class Playlist:
     self.detector = False
     
   def add(self):
-    self.indivs.append(Individual())
+    self.indivs.append(Song())
     print(f"Added to the playlist.")
     print(f"The playlist is currently composed of: {self.indivs}.")
 
