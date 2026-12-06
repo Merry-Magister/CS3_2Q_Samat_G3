@@ -8,9 +8,12 @@ class Playlist:
     self.name = name
     self.indivs = []
     self.detector = False
+    self.songTitle = None; self.songArtist = None; self.songAlbum = None; self.songGenre = None; self.songRelease = None
     
   def add(self):
-    self.indivs.append(Song())
+    self.songTitle = None; self.songArtist = None; self.songAlbum = None; self.songGenre = None; self.songRelease = None
+    self.songTitle = input("What is the song called?: "); self.songArtist = input("Who wrote the song?: "); self.songAlbum = input("What album is the song from?: "); self.songGenre = input("What genre is this song?: "); self.songRelease = input("When was this song released?: ")
+    self.indivs.append(Song(self.songTitle, self.songArtist, self.songAlbum, self.songGenre, self.songRelease))
     print(f"Added to the playlist.")
     print(f"The playlist is currently composed of: {self.indivs}.")
 
