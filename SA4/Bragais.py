@@ -23,13 +23,19 @@ class Playlist:
   def getBy(self, propertyValue):
     self.detector = False
     for item in self.indivs:
-        if item.prop1 == propertyValue:
+        if item.title == propertyValue:
             print(f"Found: {item}.")
             self.detector = True
-        elif item.prop2 == propertyValue:
+        elif item.artist == propertyValue:
             print(f"Found: {item}.")
             self.detector = True
-        elif item.prop3 == propertyValue:
+        elif item.album == propertyValue:
+            print(f"Found: {item}.")
+            self.detector = True
+        elif item.genre == propertyValue:
+            print(f"Found: {item}.")
+            self.detector = True
+        elif item.release == propertyValue:
             print(f"Found: {item}.")
             self.detector = True
         else:
@@ -40,17 +46,20 @@ class Playlist:
   def removeBy(self, propertyValue):
     self.detector = False
     for item in self.indivs:
-        if item.prop1 == propertyValue:
-            self.indivs.remove(item)
-            print(f"Removed {item}.")
+        if item.title == propertyValue:
+            print(f"Found: {item}.")
             self.detector = True
-        elif item.prop2 == propertyValue:
-            self.indivs.remove(item)
-            print(f"Removed {item}.")
+        elif item.artist == propertyValue:
+            print(f"Found: {item}.")
             self.detector = True
-        elif item.prop3 == propertyValue:
-            self.indivs.remove(item)
-            print(f"Removed {item}.")
+        elif item.album == propertyValue:
+            print(f"Found: {item}.")
+            self.detector = True
+        elif item.genre == propertyValue:
+            print(f"Found: {item}.")
+            self.detector = True
+        elif item.release == propertyValue:
+            print(f"Found: {item}.")
             self.detector = True
         else:
             print("Searching...")
